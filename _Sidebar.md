@@ -1,0 +1,3 @@
+- [English documentation](https://plushtoast.github.io/dsa5-foundryVTT-wiki/Home)
+- [Deutsche Dokumentation](https://plushtoast.github.io/dsa5-foundryVTT-wiki/de/de-Home)
+- [Automation status](https://plushtoast.github.io/dsa5-foundryVTT-wiki/automation-status)
